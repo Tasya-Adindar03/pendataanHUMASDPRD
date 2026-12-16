@@ -3,8 +3,11 @@ dikarenakan website ini masih dalam keadaan local dengan menggunakan database ph
 
 Cara untuk mengetes isi website PENDATAAN HUMAS DPRD KOTA BOGOR
 1. masuk sebagai Admin pengelola menggunakan nama email dan pw berikut:
-   email: admin@humas.test
-   PW: Admin12345
+    Admin: admin@dprd.com
+    PW: DPRDKOTABOGOR
 2. masuk sebagai Staff menggunakan nama email dan pw berikut:
-   email: hana@email.test
+   email: hana@test.com
    PW: 12345678
+
+   **SEMUA AKUN DISINI BERSIFAT SEMENTARA, JIKA SUDAH ADA EMAIL YG PASTI UNTUK ADMIN BISA DI GANTI MENGGUNAKAN COMMAND DI TERMINAL VISUAL CODE/APK PEMOGRAMAN LAIN NYA DENGAN:**
+php artisan admin:buat
